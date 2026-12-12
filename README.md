@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <img src="./assets/banner-light.png" width="100%" alt="Md Alqurayish Sharkar, AI Product Engineer. Problem, Prototype, Evals, Production.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Md Alqurayish Sharkar, AI Product Engineer. Problem, Prototype, Evals, Production.">
 </picture>
 
 <p align="center">
@@ -24,6 +24,8 @@ I build products people can trust, and I use AI where it genuinely helps.
 
 **AI attendance agent** · client work · n8n, Gemini, Google Sheets
 <br>Turns messy WhatsApp shift messages into payroll-ready rows for a London staffing company, matched against 1,400 staff and 183 sites.
+
+<img src="./assets/attendance-workflow.gif" width="100%" alt="Animated demo: messy WhatsApp messages flow through an n8n workflow and become clean attendance rows, with unclear ones flagged for review.">
 
 - **The decision:** the LLM picks names from the real list instead of writing them, and a spelling check must confirm its choice. It can't invent a person.
 - **What broke, and the fix:** spelling similarity alone failed on real messages ("Spagnalotti" scored 0.60), sister sites tied, and short names beat full ones. Fixed with list-constrained picks, staff-assignment tie-breaks and Jaro-Winkler token scoring.

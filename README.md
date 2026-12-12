@@ -66,6 +66,7 @@ I build products people can trust, and I use AI where it genuinely helps.
 | **Plagit** · Product Manager, B2B SaaS live in the UK, UAE and Italy | 2023 to 2025 |
 | **MH Premier Staffing** · Data Analyst, 45+ dashboards, 25% fewer payroll errors | 2022 to 2023 |
 | **Sheba Platform** · Reporting Analyst, 1M+ user events, +15% retention ROI | 2021 to 2022 |
+| **bKash** · Officer, Customer Profile Management | 2018 to 2021 |
 
 ---
 
